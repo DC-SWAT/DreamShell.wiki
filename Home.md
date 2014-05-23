@@ -1,0 +1,1 @@
+All available information you can get on [DreamShell home page](http://www.dc-swat.ru/page/dreamshell/) and [DC-SWAT forum](http://www.dc-swat.ru/forum/).
