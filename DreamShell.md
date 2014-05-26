@@ -2,3 +2,5 @@ All available information you can get on [DreamShell home page](http://www.dc-sw
 
 ![DreamShell Logo](http://dc-swat.ru/uploads/images/ds/4.x/rc2/Logo.png)
 ![DreamShell Desktop](http://dc-swat.ru/uploads/images/ds/4.x/rc2/Main.png)
+![DreamShell ISO Loader](http://dc-swat.ru/uploads/images/ds/4.x/rc2/ISO_Loader_main.png)
+![DreamShell File Manager](http://dc-swat.ru/uploads/images/ds/4.x/rc2/File_Manager_dual.png)
