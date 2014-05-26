@@ -1,1 +1,2 @@
+![DreamShell](http://dc-swat.ru/uploads/images/ds/4.x/rc2/Main.png)
 All available information you can get on [DreamShell home page](http://www.dc-swat.ru/page/dreamshell/) and [DC-SWAT forum](http://www.dc-swat.ru/forum/).
